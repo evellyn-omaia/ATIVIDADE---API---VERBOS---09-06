@@ -1,0 +1,69 @@
+1. Crie um endpoint GET que retorne uma lista de produtos.
+
+2. Crie um endpoint GET que busque um produto pelo Id.
+
+3. Crie um endpoint GET que retorne todos os clientes.
+
+4. Crie um endpoint GET que busque um aluno pelo Id.
+
+5. Crie um endpoint GET que retorne apenas produtos com preço maior que 100.
+
+6. Crie um endpoint GET que pesquise produtos pelo nome.
+
+7. Crie um endpoint POST para cadastrar um novo produto.
+
+8. Crie um endpoint POST para cadastrar um novo cliente.
+
+9. Crie um endpoint POST para cadastrar um aluno.
+
+10. Crie um endpoint POST que retorne CreatedAtAction.
+
+11. Crie um endpoint POST para adicionar um livro à lista.
+ 
+12. Crie um endpoint POST para cadastrar um funcionário.
+
+13. Crie um endpoint PUT para alterar o nome de um produto.
+
+14. Crie um endpoint PUT para alterar o preço de um produto.
+
+15. Crie um endpoint PUT para editar um cliente pelo Id.
+
+16. Crie um endpoint PUT para atualizar os dados de um aluno.
+
+17. Crie um endpoint PUT que retorne NoContent.
+
+18. Crie um endpoint PUT para alterar quantidade em estoque.
+
+19. Crie um endpoint DELETE para remover produto por Id.
+
+20. Crie um endpoint DELETE para excluir cliente.
+
+21. Crie um endpoint DELETE para remover aluno pelo Id.
+
+22. Crie um endpoint DELETE que retorne NotFound se não existir.
+
+23. Crie um endpoint DELETE para apagar todos os registros.
+
+24. Crie um endpoint GET para listar filmes.
+
+25. Crie um endpoint POST para cadastrar filme.
+
+26. Crie um endpoint PUT para editar filme.
+
+27. Crie um endpoint DELETE para excluir filme.
+
+28. Crie um CRUD completo de livros.
+
+29. Crie um CRUD completo de carros.
+
+30. Crie um CRUD completo de jogos.
+
+
+STATUS CODE PARA FIXAR
+
+GET sucesso = 200 OK
+POST criado = 201 Created
+PUT sucesso = 204 NoContent 
+DELETE sucesso = 204 NoContent
+Não encontrado = 404 NotFound
+Erro de dados = 400 BadRequest
